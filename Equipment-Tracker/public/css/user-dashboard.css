@@ -1,0 +1,344 @@
+/* ========================================
+   USER DASHBOARD HEADER
+======================================== */
+
+.dashboard-header {
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    font-size: 26px;
+    color: #1e293b;
+    margin-bottom: 7px;
+}
+
+.dashboard-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ========================================
+   SUMMARY CARDS
+======================================== */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.summary-card h2 {
+    color: #1e293b;
+    font-size: 27px;
+}
+
+.summary-card.available {
+    border-left-color: #16a34a;
+}
+
+.summary-card.categories {
+    border-left-color: #9333ea;
+}
+
+.summary-card.borrowed {
+    border-left-color: #ea580c;
+}
+
+/* ========================================
+   INVENTORY SECTION
+======================================== */
+
+.inventory-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.inventory-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.inventory-header h2 {
+    color: #1e293b;
+    font-size: 20px;
+}
+
+.filter-form select {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    color: #334155;
+    outline: none;
+}
+
+/* ========================================
+   EQUIPMENT LIST
+======================================== */
+
+.equipment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.equipment-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.equipment-item:hover {
+    border-color: #cbd5e1;
+}
+
+.equipment-main {
+    padding: 18px;
+    display: grid;
+    grid-template-columns:
+        minmax(150px, 1.5fr) minmax(110px, 1fr) minmax(180px, 1.5fr)
+        auto;
+    align-items: center;
+    gap: 18px;
+}
+
+.equipment-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.equipment-code {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.equipment-category {
+    color: #475569;
+    font-size: 13px;
+}
+
+.quantity-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.quantity-box {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.quantity-label {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.quantity-value {
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.equipment-action {
+    text-align: right;
+}
+
+/* ========================================
+   AVAILABILITY BADGES
+======================================== */
+
+.availability-badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.badge-available {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-limited {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.badge-unavailable {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* ========================================
+   DETAILS BUTTON
+======================================== */
+
+.details-button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.details-button:hover {
+    background: #1d4ed8;
+}
+
+/* ========================================
+   BORROWER DETAILS
+======================================== */
+
+.borrower-details {
+    border-top: 1px solid #e2e8f0;
+    background: #f8fafc;
+    padding: 18px;
+}
+
+.borrower-details h4 {
+    color: #1e293b;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.borrower-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.borrower-item {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    padding: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.borrower-name {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.borrower-info {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.borrower-status {
+    background: #ffedd5;
+    color: #c2410c;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ========================================
+   EMPTY RECORDS
+======================================== */
+
+.no-records {
+    color: #64748b;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 35px;
+    color: #64748b;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 950px) {
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .equipment-main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .equipment-action {
+        text-align: left;
+    }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 550px) {
+    .summary-cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .summary-card {
+        padding: 15px;
+    }
+
+    .summary-card h2 {
+        font-size: 23px;
+    }
+
+    .inventory-container {
+        padding: 15px;
+    }
+
+    .equipment-main {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        padding: 15px;
+    }
+
+    .quantity-info {
+        justify-content: flex-start;
+        gap: 30px;
+    }
+}

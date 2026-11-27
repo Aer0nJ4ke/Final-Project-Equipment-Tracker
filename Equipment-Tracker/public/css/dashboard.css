@@ -1,0 +1,331 @@
+/* ========================================
+   CATEGORY FILTER
+======================================== */
+
+body {
+    background-color: #f5f0e6; /* Warm Beige */
+    color: #34495e;
+}
+.equipment-filter {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.equipment-filter form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.equipment-filter select {
+    padding: 10px;
+    width: 250px;
+    max-width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* ========================================
+   SUMMARY CARDS
+======================================== */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.summary-card h4 {
+    overflow-wrap: break-word;
+}
+
+.summary-card h2 {
+    margin-top: 5px;
+}
+
+/* ========================================
+   INVENTORY CONTAINER
+======================================== */
+
+.inventory-container {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.inventory-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.inventory-header p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.inventory-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inventory-actions a {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.add-equipment {
+    background: #2563eb;
+}
+
+.checkout-equipment {
+    background: #16a34a;
+}
+
+.log-history {
+    background: #64748b;
+}
+
+/* ========================================
+   DESKTOP INVENTORY TABLE
+======================================== */
+
+.desktop-inventory {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.desktop-inventory table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.desktop-inventory th,
+.desktop-inventory td {
+    padding: 12px;
+    text-align: left;
+}
+
+.desktop-inventory th {
+    background: #f1f5f9;
+}
+
+.desktop-inventory tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.action-cell {
+    white-space: nowrap;
+}
+
+.edit-button,
+.delete-button {
+    color: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.edit-button {
+    background: #16a34a;
+}
+
+.delete-button {
+    background: #dc2626;
+    margin-left: 5px;
+}
+
+/* ========================================
+   MOBILE EQUIPMENT CARDS
+======================================== */
+
+.mobile-inventory {
+    display: none;
+}
+
+.equipment-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 15px;
+    background: white;
+}
+
+.equipment-card h3 {
+    font-size: 18px;
+    color: #1e293b;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.equipment-code {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.equipment-category {
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+.equipment-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.equipment-stat {
+    min-width: 0;
+}
+
+.equipment-stat span {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.equipment-stat strong {
+    font-size: 18px;
+    color: #1e293b;
+}
+
+.equipment-authority {
+    background: #f1f5f9;
+    color: #334155;
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.equipment-card-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.equipment-card-actions a,
+.equipment-card-actions button {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.equipment-card-actions form {
+    flex: 1;
+    display: flex;
+}
+
+.equipment-card-actions button {
+    width: 100%;
+}
+
+/* ========================================
+   MOBILE LAYOUT
+======================================== */
+
+@media (max-width: 768px) {
+    .equipment-filter {
+        padding: 16px;
+    }
+
+    .equipment-filter form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .equipment-filter select {
+        width: 100%;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 16px;
+    }
+
+    .summary-card h4 {
+        font-size: 14px;
+    }
+
+    .summary-card h2 {
+        font-size: 25px;
+    }
+
+    .inventory-container {
+        padding: 16px;
+    }
+
+    .inventory-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .inventory-actions {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .inventory-actions a {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .desktop-inventory {
+        display: none;
+    }
+
+    .mobile-inventory {
+        display: block;
+    }
+}
+
+@media (max-width: 380px) {
+    .summary-card {
+        padding: 12px;
+    }
+
+    .summary-card h4 {
+        font-size: 13px;
+    }
+
+    .summary-card h2 {
+        font-size: 22px;
+    }
+
+    .equipment-card {
+        padding: 14px;
+    }
+}
